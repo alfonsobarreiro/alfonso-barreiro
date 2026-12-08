@@ -15,7 +15,7 @@ export type Availability = {
 
 export const AVAILABILITY: Availability = {
   line: "Open to design and web development roles, contract or full-time.",
-  updated: "2026-11-10",
+  updated: "2026-12-08",
 };
 
 const MONTHS = [
