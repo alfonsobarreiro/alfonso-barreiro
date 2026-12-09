@@ -80,8 +80,8 @@ export default function AboutPage() {
             </div>
             <div className="about-hero__photo" data-reveal="">
               <Image
-                src="/images/portrait/alfonso-office-coat-2.jpg"
-                alt="Alfonso Barreiro in a navy coat and a polka-dot collar in an office hallway."
+                src="/images/portrait/alfonso-office-glasses.jpg"
+                alt="Alfonso Barreiro in glasses and a plaid shirt in an office hallway."
                 fill
                 priority
                 sizes="(max-width: 767px) 100vw, 540px"
