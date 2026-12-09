@@ -42,7 +42,7 @@ const PRINTS: Record<PrintKey, Print> = {
        here from the close, "not dotted"). */
     /* New photo 2026-12-08 (Alfonso). New filename, not an overwrite, so
        no image cache serves the old one. */
-    src:     "/images/portrait/alfonso-office-glasses.jpg",
+    src:     "/images/portrait/alfonso-office-glasses-2.jpg",
     alt:     "Alfonso Barreiro in glasses and a plaid shirt in an office hallway.",
     caption: "At work, in the office.",
     label:   "At work",
