@@ -1128,7 +1128,7 @@ export default function AIGAPortland() {
             borderTop: `1px solid ${c.border}`,
             paddingTop: "40px",
           }} className="aiga2-meta">
-            <MetaCell label="Role"   value="Web team of three: Web Chair (final calls), Web Designer, me (developer). Featured Artist delivered the brand system." />
+            <MetaCell label="Role"   value="Web team of three: Web Chair (final calls), Web Designer, me (developer). Featured Artist delivered the brand system. I became AIGA Portland's Web Chair in November 2026." />
             <MetaCell label="Year"   value="2026" />
             <MetaCell label="Stack"  value="Squarespace 7.1 · Custom CSS · Page-scoped JS" />
             <MetaCell label="Live"   value={

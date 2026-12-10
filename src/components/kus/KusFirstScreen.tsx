@@ -1,4 +1,4 @@
-import AboutPrints from "@/components/home/AboutPrints";
+import Image from "next/image";
 import KusDotField from "@/components/kus/KusDotField";
 
 /* The first screen (spec 2.2, rebuilt 2026-11-06). The reel was cut that
@@ -25,18 +25,29 @@ export default function KusFirstScreen() {
       <div className="kus-wrap kus-first__grid">
         <section id="top" aria-labelledby="kus-name" className="kus-first__name">
           <h1 id="kus-name" className="kus-t-line kus-first__h1" data-spec="DM Sans 600">
-            Alfonso Barreiro, product designer and web developer in Portland, Oregon.
+            Product Designer + Web Developer
           </h1>
           {/* The line and its lede, verbatim, moved up from their own band
               (2026-11-06 audit, section 10, finding 2), at the title size
               in navy so they do not stack a second display line. */}
           <p className="kus-t-title kus-first__lede">
-            I cut scope, then build what&rsquo;s left. Fifteen years of products, websites, logos, and print. I design in Figma and build in React, Next.js, and Squarespace.
+            15+ years of building products, websites, logos, and print. Based in Portland, Oregon.
           </p>
         </section>
-        <div className="kus-first__prints">
-          <AboutPrints />
-        </div>
+        {/* One photo (2026-12-09, Nathan's review: "you don't need the two
+            shots of you on the landing page"; Alfonso: the professional one
+            here, the hiking one on /about). Same frame as the What clients
+            say prints: an 8px paper border, 14px radius, the same shadow. */}
+        <figure className="kus-first__prints kus-first__photo">
+          <Image
+            src="/images/portrait/alfonso-office-glasses-2.jpg"
+            alt="Alfonso Barreiro in glasses and a plaid shirt in an office hallway."
+            fill
+            priority
+            sizes="(max-width: 767px) 200px, 280px"
+            style={{ objectFit: "cover" }}
+          />
+        </figure>
       </div>
       <style>{`
         /* Entrance on load (2026-11-10, Alfonso: fade in "all sections as
@@ -95,8 +106,13 @@ export default function KusFirstScreen() {
           .kus-first__prints { grid-column: 9 / span 4; justify-self: end; }
         }
         /* Small type and the button on the lattice: a paper ground. */
-        .kus-first .ap__caption { width: fit-content; background: var(--color-paper); padding: 2px 6px; margin-left: -6px; }
-        .kus-first .ap__button { background: var(--color-paper) !important; }
+        .kus-first__photo {
+          position: relative; margin: 0; width: 280px; aspect-ratio: 3 / 4;
+          border: 8px solid var(--color-paper); border-radius: 14px; overflow: hidden;
+          background: var(--color-paper);
+          box-shadow: 0 18px 40px rgb(15 40 61 / 0.32);
+        }
+        @media (max-width: 767px) { .kus-first__photo { width: 200px; } }
       `}</style>
     </KusDotField>
   );
