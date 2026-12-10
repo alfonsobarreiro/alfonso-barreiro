@@ -58,6 +58,16 @@ type Role = {
 };
 
 const roles: Role[] = [
+  /* Added 2026-12-10 (Alfonso: "I just became web chair a month ago";
+     Nathan's review: "you can add Web Chair!"). Volunteer role, so it is
+     not in the /about timeline. */
+  {
+    company:  "AIGA Portland",
+    role:     "Web Chair (volunteer)",
+    location: "Portland, OR",
+    years:    "2026 to now",
+    outcome:  "Lead the chapter's volunteer web team. Before taking the chair, I was the team's developer on the Portland Design Month 2026 site: the events calendar and the custom code.",
+  },
   {
     company:  "Independent Practice",
     role:     "Product Design Consultant",

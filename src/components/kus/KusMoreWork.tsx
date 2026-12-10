@@ -41,17 +41,21 @@ import { campaignFlipMedia } from "@/components/home/flipPieces";
    teal), so the repeats sit a full row away from that band; row 2 holds
    the three it does not (terracotta, blue, plum). 2026-11-10, audit 14,
    finding 2. */
+/* 2026-12-09 (Nathan's review: "elevate VARA Somos ... Whittaker doesn't
+   feel ready yet as a top 3 project"): Somos Unidos leads, The Whittaker
+   moves to the last slot. Plates: plum, mustard, teal over terracotta,
+   blue, green, so no column or neighbor repeats at three or two across. */
 const SLUGS = [
-  "whittaker-hotel",
+  "vara-somos-unidos",
   "mens-sole-revival-shield",
   "emblem-coffee",
   "kendra-toth-brochure",
   "boomtime-word-of-mouth-playbook",
-  "vara-somos-unidos",
+  "whittaker-hotel",
 ];
 /* Phones show three, one per discipline: a website, the logo, the ad
    campaign (audit 14, finding 1: Case studies sat 3.4 screens down). */
-const PHONE = new Set(["whittaker-hotel", "mens-sole-revival-shield", "vara-somos-unidos"]);
+const PHONE = new Set(["vara-somos-unidos", "mens-sole-revival-shield", "emblem-coffee"]);
 const SIZES = "(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 400px";
 
 /* Browser-frame cards (the Men's Sole Revival card's chrome, address bar
